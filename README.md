@@ -30,6 +30,8 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-01** - Accounting: Delete button for payables (APV); cheques and balances correct themselves; Funded / Cleared cheques block it.
+- **2026-12-01** - GOC Assistant: new look with a robot icon; drag the button or its top bar to move it.
 - **2026-12-01** - All apps: GOC Assistant button (English / Tagalog) to open screens, show how to do tasks and answer about GOC.
 - **2026-12-01** - All apps: no installation password. The GOC password is asked once when the app first opens.
 - **2026-11-13** - Payroll & Manpower: new 13th Month Pay and Non-Returning Workers pages; Retention column in Pakyawan.
