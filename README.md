@@ -30,6 +30,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-01** - All apps: GOC Assistant button (English / Tagalog) to open screens, show how to do tasks and answer about GOC.
 - **2026-12-01** - All apps: no installation password. The GOC password is asked once when the app first opens.
 - **2026-11-13** - Payroll & Manpower: new 13th Month Pay and Non-Returning Workers pages; Retention column in Pakyawan.
 - **2026-11-13** - Payroll & Manpower: import the weekly payroll Excel file (JOY file) as it is, all site sheets at once.
