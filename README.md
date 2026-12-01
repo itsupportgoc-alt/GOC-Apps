@@ -30,6 +30,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-01** - Accounting: payables can be Cash or GCash; mode of payment and voucher are chosen to match.
 - **2026-12-01** - Accounting: Delete button for payables (APV); cheques and balances correct themselves; Funded / Cleared cheques block it.
 - **2026-12-01** - GOC Assistant: new look with a robot icon; drag the button or its top bar to move it.
 - **2026-12-01** - All apps: GOC Assistant button (English / Tagalog) to open screens, show how to do tasks and answer about GOC.
