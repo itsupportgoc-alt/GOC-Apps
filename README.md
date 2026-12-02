@@ -30,6 +30,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-02** - Payroll: Transfer also brings back an inactive worker (active again, new site and category, back on the 13th Month list).
 - **2026-12-02** - 13th Month Pay: posted payroll weeks fill empty week cells by themselves, and a note above the table says why a week is missing (still a Draft, name not in the list).
 - **2026-12-02** - Payroll: Pakyawan status Partially Completed; employees listed A to Z within each site; 13th Month import accepts more week headings; a site change by Excel import now moves the 13th Month group too.
 - **2026-12-02** - Materials: new Tools & equipment tab - list of tools and equipment with status (Available, In use, Under repair, Lost, Disposed), filters, Excel import / export.
