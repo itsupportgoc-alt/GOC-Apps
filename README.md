@@ -144,3 +144,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-01: Accounting - GCash / Cash liquidation report in the v2 format.
 - 2026-12-02: Accounting - GCash / Cash liquidation sheet in landscape, latest date on top.
 - 2026-12-02: Payroll - posted payroll days go to the 13th month list; up to 31 days per week cell.
+- 2026-12-02: Materials - Print balance request (daily sheet, 3 columns, Print / PDF / Copy text).
