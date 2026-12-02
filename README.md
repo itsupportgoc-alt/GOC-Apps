@@ -30,6 +30,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-02** - Payroll: Pakyawan status Partially Completed; employees listed A to Z within each site; 13th Month import accepts more week headings; a site change by Excel import now moves the 13th Month group too.
 - **2026-12-02** - Materials: new Tools & equipment tab - list of tools and equipment with status (Available, In use, Under repair, Lost, Disposed), filters, Excel import / export.
 - **2026-12-02** - Materials: Add production button and Production flag on requests (filter, Excel import/export column); list can be grouped per day, site and category.
 - **2026-12-01** - Accounting: payables can be Cash or GCash; mode of payment and voucher are chosen to match.
