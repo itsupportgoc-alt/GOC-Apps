@@ -139,3 +139,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-11-27: Accounting - Summary -> P.O. -> APV -> payment.
 - 2026-12-01: Accounting - GCash and Cash liquidation.
 - 2026-12-01: Accounting - GCash / Cash liquidation report in the v2 format.
+- 2026-12-02: Accounting - GCash / Cash liquidation sheet in landscape, latest date on top.
