@@ -149,3 +149,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-02: Materials - Print balance request (daily sheet, 3 columns, Print / PDF / Copy text).
 - 2026-12-02: Payroll - 13th month matches names with or without a middle name.
 - 2026-12-02: Accounting - GCash / Cash top-up lines not bold.
+- 2026-12-02: Accounting - liquidation report portrait without ledger; editable signatories.
