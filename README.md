@@ -153,3 +153,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-02: Payroll - 13th month matches names with or without a middle name.
 - 2026-12-02: Accounting - GCash / Cash top-up lines not bold.
 - 2026-12-02: Accounting - liquidation report portrait without ledger; editable signatories.
+- 2026-12-02: Accounting - Summary of payables: amounts match the SOA, pay with or without P.O., paid colors, remarks, own layouts, Preview SOA.
