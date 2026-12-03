@@ -158,3 +158,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-03: Accounting - older P.O.s computed again (2307 after discount).
 - 2026-12-03: Accounting - Total unpaid (overall) with details.
 - 2026-12-03: Accounting - voucher formatting; Summary of payables balance boxes.
+- 2026-12-03: Accounting - Charts: Not yet paid (period) box removed.
