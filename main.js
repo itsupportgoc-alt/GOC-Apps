@@ -14,7 +14,7 @@ const cfg = require('./app-config.json');
 const MODULE = cfg.modules[pkg.gocModule] ? pkg.gocModule : 'home';
 const MOD = cfg.modules[MODULE];
 const TITLE = MOD.title;
-const ICON = path.join(__dirname, 'build', 'icons', MODULE + '.ico');
+const ICON = path.join(__dirname, 'build', 'icons', MODULE + (process.platform === 'darwin' ? '.png' : '.ico'));
 const FULL = MODULE === 'home';   // the "GOC Builders" app: home page with all the cards, nothing blocked
 // No secret is inside the app: the online system asks for the GOC password once and remembers this computer (cookie).
 
@@ -201,6 +201,7 @@ function buildMenu() {
       }) }
     ]}
   ];
+  if (process.platform === 'darwin') tpl.unshift({ role: 'appMenu' });   // Mac: the first menu is the app menu
   Menu.setApplicationMenu(Menu.buildFromTemplate(tpl));
 }
 
@@ -222,7 +223,8 @@ function notify(title, body, onClick) {
   } catch (e) {}
 }
 function setupUpdates() {
-  if (!autoUpdater || !app.isPackaged) return;
+  // shortcut: the unsigned Mac app cannot update itself; Mac users download the new .dmg (Help > Check for updates opens the page)
+  if (!autoUpdater || !app.isPackaged || process.platform === 'darwin') return;
   autoUpdater.channel = MODULE;            // each app has its own update file: projects.yml, payroll.yml, ...
   autoUpdater.autoDownload = true;          // download quietly in the background
   autoUpdater.autoInstallOnAppQuit = true;  // install when the app is closed
@@ -251,6 +253,7 @@ function setupUpdates() {
   setInterval(check, 4 * 60 * 60 * 1000);   // and every 4 hours while open
 }
 function checkForUpdatesNow() {
+  if (process.platform === 'darwin') { shell.openExternal('https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest'); return; }
   if (!autoUpdater || !app.isPackaged) { dialog.showMessageBox(win, { type: 'info', message: 'Updates work only in the installed app.' }); return; }
   if (updateReady) { installUpdateNow(); return; }
   manualCheck = true;

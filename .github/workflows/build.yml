@@ -77,14 +77,48 @@ jobs:
             dist/*.yml
 
   # GitHub release (the installed apps update from it)
+  # Mac app (GOC Builders only, unsigned). If it fails, the Windows release still goes out and the last Mac file is kept.
+  build-mac:
+    runs-on: macos-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Set version
+        run: npm version "1.1.${{ github.run_number }}" --no-git-tag-version --allow-same-version
+
+      - name: Build the Mac app
+        run: npx electron-builder --mac dmg --universal --publish never -c build-home-mac.json
+
+      - name: Keep the Mac file for the publish job
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-mac
+          retention-days: 3
+          path: dist/*.dmg
+
   publish:
-    needs: build
+    needs: [build, build-mac]
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
         with:
           name: dist
           path: dist
+
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: dist-mac
+          path: dist-mac
 
       - name: Add the apps that did not change (copied from the last release, same version)
         env:
@@ -109,6 +143,8 @@ jobs:
               echo "$a: kept $(grep -m1 '^version:' out/$a.yml)"
             fi
           done
+          if ls dist-mac/*.dmg >/dev/null 2>&1; then cp dist-mac/*.dmg out/; echo "mac: NEW"
+          else gh release download "$prev" --repo "$GITHUB_REPOSITORY" -D out -p "GOC-Builders-Mac.dmg" || echo "mac: none yet"; fi
           ls -la out
           names=""
           for a in $SEL; do case $a in home) n="GOC Builders";; projects) n="Project Hub";; payroll) n="Payroll & Manpower";; materials) n="Materials Monitoring";; concerns) n="Project Concerns";; accounting) n="Accounting & Purchasing";; esac; names="$names${names:+, }$n"; done
@@ -133,6 +169,9 @@ jobs:
             | Materials Monitoring | [GOC-Materials-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Materials-Setup.exe) |
             | Project Concerns | [GOC-Concerns-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Concerns-Setup.exe) |
             | Accounting & Purchasing | [GOC-Accounting-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Accounting-Setup.exe) |
+            | **GOC Builders for Mac** (home page, all systems) | [GOC-Builders-Mac.dmg](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Builders-Mac.dmg) |
+
+            Mac: open the .dmg, drag GOC Builders to Applications. The first time, right-click the app > Open > Open (it is not signed by Apple). The Mac app does not update itself: download the newest .dmg here.
 
             Installed apps update themselves: they download the new version in the background and install it when closed (or Help > Check for updates).
           files: out/*
@@ -147,7 +186,7 @@ jobs:
           latest="v1.1.${{ github.run_number }}"
           for t in $(gh release list --repo "$R" --limit 1000 --json tagName -q '.[].tagName'); do
             [ "$t" = "$latest" ] && continue
-            for a in $(gh release view "$t" --repo "$R" --json assets -q '.assets[].name' | grep -E '\.exe(\.blockmap)?$' || true); do
+            for a in $(gh release view "$t" --repo "$R" --json assets -q '.assets[].name' | grep -E '\.(exe|dmg)(\.blockmap)?$' || true); do
               gh release delete-asset "$t" "$a" --repo "$R" -y || true
             done
           done

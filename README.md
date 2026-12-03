@@ -10,6 +10,7 @@ Download and install the app you need. The apps **update themselves** when a new
 | Materials Monitoring | [GOC-Materials-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Materials-Setup.exe) |
 | Project Concerns | [GOC-Concerns-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Concerns-Setup.exe) |
 | Accounting & Purchasing | [GOC-Accounting-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Accounting-Setup.exe) |
+| **GOC Builders for Mac** (home page, all systems) | [GOC-Builders-Mac.dmg](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Builders-Mac.dmg) |
 
 All versions: [Releases](https://github.com/itsupportgoc-alt/GOC-Apps/releases)
 
@@ -18,6 +19,12 @@ All versions: [Releases](https://github.com/itsupportgoc-alt/GOC-Apps/releases)
 1. Click the download link of the app you need.
 2. Open the downloaded `.exe` and follow the installer.
 3. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**.
+
+## Mac
+
+1. Download `GOC-Builders-Mac.dmg`, open it, and drag **GOC Builders** to **Applications**.
+2. The first time: right-click the app > **Open** > **Open** (the app is not signed by Apple). On a newer Mac: System Settings > Privacy & Security > **Open Anyway**.
+3. The Mac app does **not** update itself. Download the newest `.dmg` from this page when a new version is published.
 
 ## Updates
 

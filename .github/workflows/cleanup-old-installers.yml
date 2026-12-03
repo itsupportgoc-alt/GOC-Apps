@@ -27,7 +27,7 @@ jobs:
           n=0
           for t in $(gh release list --repo "$R" --limit 1000 --json tagName -q '.[].tagName'); do
             [ "$t" = "$latest" ] && continue
-            for a in $(gh release view "$t" --repo "$R" --json assets -q '.assets[].name' | grep -E '\.exe(\.blockmap)?$' || true); do
+            for a in $(gh release view "$t" --repo "$R" --json assets -q '.assets[].name' | grep -E '\.(exe|dmg)(\.blockmap)?$' || true); do
               gh release delete-asset "$t" "$a" --repo "$R" -y; n=$((n+1))
             done
           done

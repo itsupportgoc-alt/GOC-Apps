@@ -1,0 +1,41 @@
+{
+  "appId": "com.gocbuilders.home",
+  "productName": "GOC Builders",
+  "copyright": "GOC Builders",
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "files": [
+    "main.js",
+    "preload.js",
+    "settings.html",
+    "offline.html",
+    "goc-logo.png",
+    "app-config.json",
+    "package.json",
+    "build/icons/**"
+  ],
+  "extraMetadata": {
+    "name": "goc-builders",
+    "productName": "GOC Builders",
+    "gocModule": "home"
+  },
+  "artifactName": "GOC-Builders-Mac.${ext}",
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": [
+          "universal"
+        ]
+      }
+    ],
+    "icon": "build/icons/home.icns",
+    "identity": null,
+    "category": "public.app-category.business"
+  },
+  "dmg": {
+    "title": "GOC Builders"
+  }
+}
