@@ -160,3 +160,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-03: Accounting - voucher formatting; Summary of payables balance boxes.
 - 2026-12-03: Accounting - Charts: Not yet paid (period) box removed.
 - 2026-12-03: Accounting - vouchers: include payment details option, Excel-like payment details.
+- 2026-12-03: Accounting - Mandatory contributions page loads again.
