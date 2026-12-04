@@ -191,3 +191,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-04** - Accounting: Cash payments import makes a big workbook light before sending; shows how many payments have notes.
 - **2026-12-04** - Materials: Select all and Delete selected on Requests by category (copies kept).
 - **2026-12-04** - All apps updated together (latest changes: Cash payments notes, Materials select / delete, MRF, Local Purchase, payroll preview).
+- **2026-12-04** - Accounting: Cash payments table full height, bigger text, notes in bold.
