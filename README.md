@@ -184,3 +184,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-04** - Accounting: Cash payments import reads a NOTE column into Notes.
 - **2026-12-04** - Accounting: vouchers - With 2307 tick (APV with or without the VAT / W/Tax breakdown).
 - **2026-12-04** - Payroll: preview - manpower per designation and CA requests laid out like their sheet.
+- **2026-12-04** - Materials: MRF - Material Receiving Form for incoming materials per site.
