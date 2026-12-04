@@ -182,3 +182,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-04** - Accounting: Cash payments - Notes / voucher column (notes, Cash voucher and cash APV).
 - **2026-12-04** - GOC Equipment app is back: Tools & Equipment Monitoring is its own system again (home card, own app).
 - **2026-12-04** - Accounting: Cash payments import reads a NOTE column into Notes.
+- **2026-12-04** - Accounting: vouchers - With 2307 tick (APV with or without the VAT / W/Tax breakdown).
