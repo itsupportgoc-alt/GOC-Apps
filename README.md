@@ -173,3 +173,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-04: Payroll - payroll Preview (Print / PDF / Excel in their payroll format).
 - 2026-12-04: Payroll - 13th month SITES / ADMIN buttons.
 - 2026-12-04: Accounting - Cash payments page.
+- 2026-12-04: Payroll - SITES / ADMIN on the payroll sheet, designation order, signature column.
