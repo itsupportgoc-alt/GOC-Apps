@@ -3,7 +3,7 @@
 # Installed apps check https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/<app>.yml and update themselves.
 # (Apps v1.1.31 - v1.1.35 check https://lightgreen-rhinoceros-813705.hostingersite.com/updates/<app>.yml, which sends them here.)
 #
-# ONLY THE CHANGED APPS UPDATE: release-apps.txt names the apps to update (home projects payroll materials concerns accounting, or all).
+# ONLY THE CHANGED APPS UPDATE: release-apps.txt names the apps to update (home projects payroll materials concerns accounting equipment, or all).
 # The GOC Builders app (home, all systems) is always updated. The other apps are copied unchanged from the last release,
 # so they keep their version and do not update.
 name: Build GOC apps
@@ -37,7 +37,7 @@ jobs:
           list="${{ github.event.inputs.apps }}"
           if [ -z "$list" ] && [ -f release-apps.txt ]; then list="$(tr -d '\r' < release-apps.txt | grep -v '^#' | tr '\n' ' ')"; fi
           list="$(echo "$list" | tr ',' ' ' | tr 'A-Z' 'a-z')"
-          all="home projects payroll materials concerns accounting"
+          all="home projects payroll materials concerns accounting equipment"
           if [ -z "$(echo $list)" ] || echo " $list " | grep -q " all "; then sel="$all"
           else sel="home"; for a in $list; do if [ -f "build-$a.json" ] && [ "$a" != home ]; then sel="$sel $a"; fi; done; fi
           echo "apps=$sel" >> "$GITHUB_OUTPUT"
@@ -130,7 +130,7 @@ jobs:
           mkdir -p out
           prev=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName -q .tagName)
           echo "Last release: $prev"
-          for a in home projects payroll materials concerns accounting; do
+          for a in home projects payroll materials concerns accounting equipment; do
             if echo " $SEL " | grep -q " $a "; then
               cp "dist/$a.yml" out/
               exe=$(grep -m1 '^path:' "out/$a.yml" | sed 's/^path: *//' | tr -d "'\"\r")
@@ -147,7 +147,7 @@ jobs:
           else gh release download "$prev" --repo "$GITHUB_REPOSITORY" -D out -p "GOC-Builders-Mac.dmg" || echo "mac: none yet"; fi
           ls -la out
           names=""
-          for a in $SEL; do case $a in home) n="GOC Builders";; projects) n="Project Hub";; payroll) n="Payroll & Manpower";; materials) n="Materials Monitoring";; concerns) n="Project Concerns";; accounting) n="Accounting & Purchasing";; esac; names="$names${names:+, }$n"; done
+          for a in $SEL; do case $a in home) n="GOC Builders";; projects) n="Project Hub";; payroll) n="Payroll & Manpower";; materials) n="Materials Monitoring";; concerns) n="Project Concerns";; accounting) n="Accounting & Purchasing";; equipment) n="Tools & Equipment Monitoring";; esac; names="$names${names:+, }$n"; done
           echo "UPDATED=$names" >> "$GITHUB_ENV"
 
       - name: Publish release
@@ -169,6 +169,7 @@ jobs:
             | Materials Monitoring | [GOC-Materials-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Materials-Setup.exe) |
             | Project Concerns | [GOC-Concerns-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Concerns-Setup.exe) |
             | Accounting & Purchasing | [GOC-Accounting-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Accounting-Setup.exe) |
+            | Tools & Equipment Monitoring | [GOC-Equipment-Setup.exe](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Equipment-Setup.exe) |
             | **GOC Builders for Mac** (home page, all systems) | [GOC-Builders-Mac.dmg](https://github.com/${{ github.repository }}/releases/latest/download/GOC-Builders-Mac.dmg) |
 
             Mac: open the .dmg, drag GOC Builders to Applications. The first time, right-click the app > Open > Open (it is not signed by Apple). The Mac app does not update itself: download the newest .dmg here.

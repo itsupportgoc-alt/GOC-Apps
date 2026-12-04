@@ -1,0 +1,59 @@
+{
+  "appId": "com.gocbuilders.equipment",
+  "productName": "GOC Equipment",
+  "copyright": "GOC Builders",
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "files": [
+    "main.js",
+    "preload.js",
+    "settings.html",
+    "offline.html",
+    "goc-logo.png",
+    "app-config.json",
+    "package.json",
+    "build/icons/**"
+  ],
+  "extraMetadata": {
+    "name": "goc-equipment",
+    "productName": "GOC Equipment",
+    "gocModule": "equipment"
+  },
+  "artifactName": "GOC-Equipment-Setup.${ext}",
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "build/icons/equipment.ico",
+    "executableName": "GOC-Equipment"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": "always",
+    "createStartMenuShortcut": true,
+    "shortcutName": "GOC Equipment",
+    "menuCategory": "GOC Builders",
+    "installerIcon": "build/icons/equipment.ico",
+    "uninstallerIcon": "build/icons/equipment.ico",
+    "uninstallDisplayName": "GOC Equipment",
+    "runAfterFinish": true,
+    "deleteAppDataOnUninstall": false
+  },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": "https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download",
+      "channel": "equipment"
+    }
+  ]
+}

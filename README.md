@@ -4,12 +4,13 @@ Download and install the app you need. The apps **update themselves** when a new
 
 | App | Download |
 |---|---|
-| **GOC Builders** (home page with all 5 systems) | [GOC-Builders-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Builders-Setup.exe) |
+| **GOC Builders** (home page with all 6 systems) | [GOC-Builders-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Builders-Setup.exe) |
 | Project Hub | [GOC-Projects-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Projects-Setup.exe) |
 | Payroll & Manpower | [GOC-Payroll-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Payroll-Setup.exe) |
 | Materials Monitoring | [GOC-Materials-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Materials-Setup.exe) |
 | Project Concerns | [GOC-Concerns-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Concerns-Setup.exe) |
 | Accounting & Purchasing | [GOC-Accounting-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Accounting-Setup.exe) |
+| Tools & Equipment Monitoring | [GOC-Equipment-Setup.exe](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Equipment-Setup.exe) |
 | **GOC Builders for Mac** (home page, all systems) | [GOC-Builders-Mac.dmg](https://github.com/itsupportgoc-alt/GOC-Apps/releases/latest/download/GOC-Builders-Mac.dmg) |
 
 All versions: [Releases](https://github.com/itsupportgoc-alt/GOC-Apps/releases)
@@ -179,3 +180,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - Materials: Sites material request page (grouped by site; FOR LOCAL, FOR FABRICATION, PENDING, DELIVER, RECEIVE buttons).
 - **2026-12-04** - Tools & Equipment Monitoring is now a section of Materials Monitoring; the separate GOC Equipment app is removed (uninstall it if installed). Payroll: CA request box back under the chosen site.
 - **2026-12-04** - Accounting: Cash payments - Notes / voucher column (notes, Cash voucher and cash APV).
+- **2026-12-04** - GOC Equipment app is back: Tools & Equipment Monitoring is its own system again (home card, own app).
