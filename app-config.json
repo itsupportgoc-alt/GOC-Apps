@@ -24,6 +24,10 @@
     "accounting": {
       "path": "accounting/",
       "title": "GOC Accounting & Purchasing"
+    },
+    "equipment": {
+      "path": "equipment/",
+      "title": "GOC Tools & Equipment Monitoring"
     }
   }
 }
