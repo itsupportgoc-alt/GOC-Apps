@@ -170,3 +170,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-03: Accounting - Mandatory contributions page loads again.
 - 2026-12-03: Payroll - 13th month summary without the ADMIN group.
 - 2026-12-03: Payroll - 13th month release sheet download.
+- 2026-12-04: Payroll - payroll Preview (Print / PDF / Excel in their payroll format).
