@@ -185,3 +185,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-04** - Accounting: vouchers - With 2307 tick (APV with or without the VAT / W/Tax breakdown).
 - **2026-12-04** - Payroll: preview - manpower per designation and CA requests laid out like their sheet.
 - **2026-12-04** - Materials: MRF - Material Receiving Form for incoming materials per site.
+- **2026-12-04** - Materials: new request status Local Purchase.
