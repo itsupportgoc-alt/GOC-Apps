@@ -32,7 +32,7 @@ function normalizeUrl(u) {
     const p = new URL(u);
     let base = p.origin + p.pathname;
     // if someone pastes the full module link, keep only the site address
-    base = base.replace(/\/(projects|payroll|materials|concerns|accounting|equipment)\/?.*$/i, '/');
+    base = base.replace(/\/(projects|payroll|materials|concerns)\/?.*$/i, '/');
     if (!base.endsWith('/')) base += '/';
     return base;
   } catch (e) { return ''; }

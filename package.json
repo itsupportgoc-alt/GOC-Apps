@@ -14,7 +14,6 @@
     "build:materials": "electron-builder --win nsis --x64 --publish never -c build-materials.json",
     "build:all": "npm run build:projects && npm run build:payroll && npm run build:materials && npm run build:concerns && npm run build:home",
     "build:concerns": "electron-builder --win nsis --x64 --publish never -c build-concerns.json",
-    "build:equipment": "electron-builder --win nsis --x64 --publish never -c build-equipment.json",
     "build:home": "electron-builder --win nsis --x64 --publish never -c build-home.json"
   },
   "devDependencies": {
