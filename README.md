@@ -187,3 +187,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-04** - Materials: MRF - Material Receiving Form for incoming materials per site.
 - **2026-12-04** - Materials: new request status Local Purchase.
 - **2026-12-04** - Materials: status Hold is now MRF (MRF button follows the status).
+- **2026-12-04** - Accounting: Cash payments import reads only the visible sheet of the workbook, skips empty rows, reads the notes.
