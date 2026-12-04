@@ -177,3 +177,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - 2026-12-04: Accounting - Cash payments by control number.
 - 2026-12-04: Accounting - Cash payments import reads cell notes.
 - Materials: Sites material request page (grouped by site; FOR LOCAL, FOR FABRICATION, PENDING, DELIVER, RECEIVE buttons).
+- **2026-12-04** - Tools & Equipment Monitoring is now a section of Materials Monitoring; the separate GOC Equipment app is removed (uninstall it if installed). Payroll: CA request box back under the chosen site.
