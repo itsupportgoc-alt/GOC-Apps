@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-07** - Project Hub: Summary of billing has a new By district view (grouped by Client / Agency, with a total per district).
 - **2026-12-02** - All systems: removed the footer text at the bottom of every page.
 - **2026-12-02** - GOC Assistant: attach an Excel / CSV and say "import only the updates"; it finds the list, shows new / changed / unchanged rows, and saves only after you press Import.
 - **2026-12-02** - GOC Assistant: read a photo (Tesseract OCR in the browser, no outside service); a receipt fills the GCash / Cash Add line form and a balance request screenshot fills Paste message. You check and save.
