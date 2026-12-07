@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-08** - Tools & Equipment: Import file button (Excel, CSV, Word) with a preview of where it goes.
 - **2026-12-08** - Tools & Equipment: Select all and Delete selected on Tools & equipment and Repair concerns (a copy is kept).
 - **2026-12-07** - Accounting & Purchasing: Petty cash weeks are Saturday to Friday; itemized ledger per month; weekly voucher in landscape.
 - **2026-12-07** - Accounting & Purchasing: Cash liquidation is now Petty cash liquidation (weekly vouchers, monthly report, itemized ledger, import of the BOOK).
