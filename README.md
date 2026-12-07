@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-07** - Import: a CSV file named .xlsx is now accepted; Materials says when a file belongs in Tools & Equipment.
 - **2026-12-07** - Materials: Print balance request without the repair units, EVMC only button; Paste message can open the Word file.
 - **2026-12-07** - Tools & Equipment: Paste repair list (message or Word file) and Print for repair units.
 - **2026-12-07** - Materials Monitoring: new Import button - it finds where your Excel / CSV file goes and previews it before saving.
