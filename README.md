@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-07** - Tools & Equipment: pasting a repair list also adds missing units to the equipment list (Under repair).
 - **2026-12-07** - Tools & Equipment: Paste message button at the top; units not in the list stay open unless you tick them.
 - **2026-12-07** - Import: a CSV file named .xlsx is now accepted; Materials says when a file belongs in Tools & Equipment.
 - **2026-12-07** - Materials: Print balance request without the repair units, EVMC only button; Paste message can open the Word file.
