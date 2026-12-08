@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-08** - Accounting: print the summary of payables one page per supplier.
 - **2026-12-08** - Accounting: Summary of payables records part payments and keeps the rest in the balance.
 - **2026-12-08** - Tools & Equipment: new By site page to see and update each site's equipment and tools.
 - **2026-12-08** - Tools & Equipment: weekly import asks about items missing from the list (moved, lost, disposed).
