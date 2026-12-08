@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-08** - Tools & Equipment: Equipment and Tools are now separate menu items.
 - **2026-12-08** - Accounting & Purchasing: CORPO has its own APV number series.
 - **2026-12-08** - Accounting & Purchasing: taller rows in the Summary of payables preview.
 - **2026-12-08** - Accounting & Purchasing: voucher Payment Details lines; General Manager signatures in Approved by.
