@@ -219,3 +219,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-04** - All apps updated together (latest changes: Cash payments notes, Materials select / delete, MRF, Local Purchase, payroll preview).
 - **2026-12-04** - Accounting: Cash payments table full height, bigger text, notes in bold.
 - **2026-12-08** - Accounting: overall balance preview per supplier and for all suppliers (printable).
+- **2026-12-08** - Tools & Equipment: separate Equipment / Tools summary with under repair.
