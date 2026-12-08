@@ -221,3 +221,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-08** - Accounting: overall balance preview per supplier and for all suppliers (printable).
 - **2026-12-08** - Tools & Equipment: separate Equipment / Tools summary with under repair.
 - **2026-12-08** - Accounting: signature block on Summary of payables printouts; Page style (font, size, spacing) in every preview.
+- **2026-12-08** - Accounting: 2307 shown in the Payment summary report breakdown.
