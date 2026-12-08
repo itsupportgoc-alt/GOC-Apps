@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-08** - Accounting & Purchasing: Cheque Monitoring (was Issuance of PDC); payment summary report matches the Summary of payables columns.
 - **2026-12-08** - Tools & Equipment: Import file button (Excel, CSV, Word, PDF) with a preview of where it goes.
 - **2026-12-08** - Tools & Equipment: Select all and Delete selected on Tools & equipment and Repair concerns (a copy is kept).
 - **2026-12-07** - Accounting & Purchasing: Petty cash weeks are Saturday to Friday; itemized ledger per month; weekly voucher in landscape.

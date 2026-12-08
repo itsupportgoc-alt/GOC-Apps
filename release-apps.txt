@@ -2,3 +2,4 @@
 # The GOC Builders app (home) is always updated; the others not listed keep their version.
 home
 equipment
+accounting
