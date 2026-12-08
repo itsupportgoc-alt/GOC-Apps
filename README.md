@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-08** - Accounting & Purchasing: CORPO has its own APV number series.
 - **2026-12-08** - Accounting & Purchasing: taller rows in the Summary of payables preview.
 - **2026-12-08** - Accounting & Purchasing: voucher Payment Details lines; General Manager signatures in Approved by.
 - **2026-12-08** - Accounting & Purchasing: CORPO view (P.O., Summary, Payment) kept apart from GOC.
