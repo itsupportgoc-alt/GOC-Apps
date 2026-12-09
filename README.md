@@ -235,3 +235,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-09** - Accounting: new P.O. forms page.
 - **2026-12-09** - Accounting: P.O. forms like their Excel (7 kinds, 2 per page, numbered blank forms).
 - **2026-12-09** - Accounting: Contrade logo, proof of payment fit to pages.
+- **2026-12-09** - Accounting: P.O. forms match their GOC P.O. 2026 sheet; Fuel Link picks the Fuel P.O.
