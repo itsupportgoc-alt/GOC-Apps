@@ -224,3 +224,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-08** - Accounting: signature block on Summary of payables printouts; Page style (font, size, spacing) in every preview.
 - **2026-12-08** - Accounting: 2307 shown in the Payment summary report breakdown.
 - **2026-12-09** - Accounting: merge same APV (one cheque, several SOAs), add SOA to its APV on save, Cheque payable to per supplier.
+- **2026-12-09** - Accounting: CONTRADE data imported; Contrade heading and signatories on its vouchers and SOAs.
