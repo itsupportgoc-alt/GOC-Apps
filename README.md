@@ -232,3 +232,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-09** - Accounting: proof of payment attachments; NOTE / cheque payable to on Summary of payables.
 - **2026-12-09** - Accounting: liquidation report uppercase, even rows.
 - **2026-12-09** - Accounting: liquidation report fit to pages; Contrade Rockwell font.
+- **2026-12-09** - Accounting: new P.O. forms page.
