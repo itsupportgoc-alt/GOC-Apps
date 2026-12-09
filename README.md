@@ -226,3 +226,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-09** - Accounting: merge same APV (one cheque, several SOAs), add SOA to its APV on save, Cheque payable to per supplier.
 - **2026-12-09** - Accounting: CONTRADE data imported; Contrade heading and signatories on its vouchers and SOAs.
 - **2026-12-09** - Accounting: merged APV line expands to its SOAs (Edit) and payables.
+- **2026-12-09** - Accounting: Merge into one SOA for one APV / cheque.
