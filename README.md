@@ -229,3 +229,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-09** - Accounting: Merge into one SOA for one APV / cheque.
 - **2026-12-09** - Accounting: + Add payment (one APV, several payments).
 - **2026-12-09** - Accounting: Contrade voucher form.
+- **2026-12-09** - Accounting: proof of payment attachments; NOTE / cheque payable to on Summary of payables.
