@@ -233,3 +233,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-09** - Accounting: liquidation report uppercase, even rows.
 - **2026-12-09** - Accounting: liquidation report fit to pages; Contrade Rockwell font.
 - **2026-12-09** - Accounting: new P.O. forms page.
+- **2026-12-09** - Accounting: P.O. forms like their Excel (7 kinds, 2 per page, numbered blank forms).
