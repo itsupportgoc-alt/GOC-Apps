@@ -243,3 +243,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-10** - Accounting: Received by kept per supplier.
 - **2026-12-10** - Accounting: BIR Form 2307.
 - **2026-12-10** - Accounting: BIR 2307 page.
+- **2026-12-10** - Accounting: BIR 2307 one per issuance, separate PDF files.
