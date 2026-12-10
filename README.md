@@ -238,3 +238,4 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 - **2026-12-09** - Accounting: P.O. forms match their GOC P.O. 2026 sheet; Fuel Link picks the Fuel P.O.
 - **2026-12-09** - Payroll & Manpower: 13th Month Excel download grouped by site.
 - **2026-12-09** - Accounting: P.O. forms have their own number series.
+- **2026-12-10** - Accounting: GCash/Cash search all months, cash payments voucher returned, Received by signatory, bigger Contrade logo.
