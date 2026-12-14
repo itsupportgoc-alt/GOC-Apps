@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: invoice scans in the PDF; quarter options.
 - **2026-12-14** - Project Hub: click a project's notes to read them large.
 - **2026-12-14** - Project Hub: agency drop-down on All projects.
 - **2026-12-14** - Accounting: 2307 without an APV; service invoice scans.
