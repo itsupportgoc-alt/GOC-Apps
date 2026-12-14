@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: Receipts log Print, PDF and Excel column fixes.
 - **2026-12-14** - Accounting: 2307 tick by quarter and summary; receipts log Excel with formulas; better Receipts / Service invoice PDF.
 - **2026-12-14** - Accounting: Name & Signature label moved below the Received By line on vouchers.
 - **2026-12-14** - Dark mode: Export to Excel menu and two other boxes are readable again.
