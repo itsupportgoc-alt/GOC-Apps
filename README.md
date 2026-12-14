@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: Name & Signature label moved below the Received By line on vouchers.
 - **2026-12-14** - Dark mode: Export to Excel menu and two other boxes are readable again.
 - **2026-12-14** - Payroll: 13th month appliance by years of service, with a Gift items summary.
 - **2026-12-09** - Payroll: 13th month Release sheet is arranged by years of service with subtotals; per site is still in the ▾ menu.
