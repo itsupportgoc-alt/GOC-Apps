@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: 2307 without an APV; service invoice scans.
 - **2026-12-14** - Accounting: all ticked 2307s in one PDF.
 - **2026-12-14** - Accounting: fixed Save layout not saving.
 - **2026-12-14** - Accounting: saving your own summary layout keeps it.
