@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: last payment shown under the total in the Summary of payables preview.
 - **2026-12-14** - Accounting: 2307 by item date; cement under Fortem Cement, other items under Pioneer.
 - **2026-12-14** - Accounting: Receipts log Print, PDF and Excel column fixes.
 - **2026-12-14** - Accounting: 2307 tick by quarter and summary; receipts log Excel with formulas; better Receipts / Service invoice PDF.
