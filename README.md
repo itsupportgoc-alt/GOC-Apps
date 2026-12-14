@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Project Hub: All projects back in the menu.
 - **2026-12-14** - Project Hub: Ongoing and Completed in the menu.
 - **2026-12-14** - Accounting: APV layout and payment colors.
 - **2026-12-14** - Accounting: invoice scans in the PDF; quarter options.
