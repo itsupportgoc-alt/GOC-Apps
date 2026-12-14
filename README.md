@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: account holder, bank and account number fill in on the payable form.
 - **2026-12-14** - Accounting: P.O. in the voucher print choices; shorter P.O. border.
 - **2026-12-14** - Accounting: editable layout of the supplier Summary of payables.
 - **2026-12-14** - Accounting: receipts log and service invoice log per quarter.
