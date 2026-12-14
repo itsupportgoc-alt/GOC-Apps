@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: 2307 summary arranged by APV No.
 - **2026-12-14** - Accounting: layout of the APV and cash vouchers.
 - **2026-12-14** - Accounting: expense report, 2307 summary, amount before tax.
 - **2026-12-14** - Project Hub: only the matching card on Ongoing and Completed.
