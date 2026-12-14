@@ -130,13 +130,24 @@ function createWindow() {
     return { action: 'deny' };
   });
 
-  // Downloads (Excel / CSV / documents): ask where to save
+  // Downloads (Excel / CSV / documents): ask where to save. The file type is set and a dropped ending put back, so a retyped name still opens.
   win.webContents.session.on('will-download', (e, item) => {
-    const p = dialog.showSaveDialogSync(win, { defaultPath: path.join(app.getPath('downloads'), item.getFilename()) });
+    const name = item.getFilename(), ext = path.extname(name).slice(1);
+    let p = dialog.showSaveDialogSync(win, { defaultPath: path.join(app.getPath('downloads'), name),
+      filters: ext ? [{ name: ext.toUpperCase() + ' file', extensions: [ext] }] : [] });
+    if (p && ext) p = withExt(p, ext);
     if (p) item.setSavePath(p); else item.cancel();
   });
 
   loadModule();
+}
+
+/* "report" or "report v.2" -> "report.xlsx"; never over a file the Save window did not ask about */
+function withExt(p, ext) {
+  if (path.extname(p).toLowerCase() === '.' + ext.toLowerCase()) return p;
+  let out = `${p}.${ext}`;
+  for (let i = 2; fs.existsSync(out); i++) out = `${p} (${i}).${ext}`;
+  return out;
 }
 
 function openSettings() {
