@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-14** - Accounting: editable layout of the supplier Summary of payables.
 - **2026-12-14** - Accounting: receipts log and service invoice log per quarter.
 - **2026-12-14** - All apps: downloaded files keep their type (.xlsx, .pdf) even when the name is retyped in the Save window.
 - **2026-12-14** - Accounting: fixed the last payment's Period covered in the Summary of payables preview.
