@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-15** - 2307 summary shows the Amount column; Layout can resize columns.
 - **2026-12-15** - Accounting: BIR 2307 form in white and grey.
 - **2026-12-15** - Layout button beside Print on list pages.
 - **2026-12-15** - Security: internal notes not shown on the website.
