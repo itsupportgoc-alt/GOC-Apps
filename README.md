@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-15** - Security: internal notes not shown on the website.
 - **2026-12-15** - Security update.
 - **2026-12-15** - Accounting: a paid invoice no longer shows as an unpaid 2307.
 - **2026-12-15** - Accounting: 2307s of Pioneer and Fortem include unpaid invoices.
