@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-15** - Accounting: 2307s of Pioneer and Fortem include unpaid invoices.
 - **2026-12-15** - Print previews: font, text size, margins, landscape and columns.
 - **2026-12-14** - Attached files are kept safe during updates.
 - **2026-12-14** - Accounting: 2307 summary arranged by APV No.
