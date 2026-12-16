@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-16** - Accounting: SSS / PhilHealth / Pag-IBIG page accepts attachments per month.
 - **2026-12-16** - Accounting: Purchase order print has a thicker border and a shorter header.
 - **2026-12-16** - Accounting: Online Payment Voucher payment details aligned.
 - **2026-12-16** - Accounting: Mandatory contributions accepts attachments per month.
