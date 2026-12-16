@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-16** - Accounting: Mandatory contributions accepts attachments per month.
 - **2026-12-16** - Christmas decorations are removed on January 1.
 - **2026-12-16** - GOC Assistant knows the new pages and wears a Santa hat.
 - **2026-12-16** - Santa pulls a Merry Christmas banner with Christmas lights.
