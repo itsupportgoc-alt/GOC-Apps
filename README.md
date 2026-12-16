@@ -38,11 +38,12 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-16** - Christmas decorations are removed on January 1.
 - **2026-12-16** - GOC Assistant knows the new pages and wears a Santa hat.
 - **2026-12-16** - Santa pulls a Merry Christmas banner with Christmas lights.
 - **2026-12-16** - The reindeer walks its legs.
 - **2026-12-16** - Santa is always on and keeps flying.
-- **2026-12-16** - A little Santa flies across the top of every page until January 6.
+- **2026-12-16** - A little Santa flies across the top of every page until December 31.
 - **2026-12-16** - Accounting: GCash liquidation lines accept attachments.
 - **2026-12-15** - 2307 summary shows supplier TIN and address.
 - **2026-12-15** - 2307 is dated by its CV/OPV date (summary, quarters, form).
