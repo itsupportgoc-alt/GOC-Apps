@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-16** - GOC Assistant knows the new pages and wears a Santa hat.
 - **2026-12-16** - Santa pulls a Merry Christmas banner with Christmas lights.
 - **2026-12-16** - The reindeer walks its legs.
 - **2026-12-16** - Santa is always on and keeps flying.
