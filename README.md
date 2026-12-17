@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-17** - Cheque monitoring Excel: grand total at the top of each sheet.
 - **2026-12-17** - Accounting: Summary of payables can print with the data centred.
 - **2026-12-17** - Security improvements; deleted projects and workers are kept as copies.
 - **2026-12-17** - Cheque monitoring Excel: all cheques, weekly subtotals and colour legend.
