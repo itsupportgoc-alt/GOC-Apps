@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-17** - Cheque monitoring: Excel download with one sheet per bank and the amounts due.
 - **2026-12-17** - Accounting: SSS / PhilHealth / Pag-IBIG files dropped together are sorted into their months.
 - **2026-12-17** - The Merry Christmas banner behind Santa waves like a flag.
 - **2026-12-16** - Accounting: SSS / PhilHealth / Pag-IBIG page accepts attachments per month.
