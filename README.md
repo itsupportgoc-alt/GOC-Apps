@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-17** - Cheque Monitoring: Download PDF under the company letterhead.
 - **2026-12-17** - Cheque monitoring Excel: company letterhead, bank name, total boxes and colour coding.
 - **2026-12-17** - Cheque Monitoring: Remove button for hand-typed cheques.
 - **2026-12-17** - Filters take several choices, search finds amounts, All cheques search fixed.
