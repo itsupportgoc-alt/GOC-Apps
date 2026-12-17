@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-17** - All cheques PDF and Excel: period amounts on top.
 - **2026-12-17** - Cheque Monitoring: a funded cheque now counts as cleared.
 - **2026-12-17** - Cheque Monitoring: Download PDF under the company letterhead.
 - **2026-12-17** - Cheque monitoring Excel: company letterhead, bank name, total boxes and colour coding.
