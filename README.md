@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-18** - Payment Summary Report: Prepared, Checked and Approved by signatures.
 - **2026-12-18** - APV voucher list has Payment Summary Report; cheque monitoring portrait; letterhead on Accounting Excel.
 - **2026-12-17** - Cheque downloads cover the recent quarter and upcoming cheques (All dates still available).
 - **2026-12-17** - Cheque Monitoring: Cleared same as Funded; colours for cancelled, bounced and replacement cheques.
