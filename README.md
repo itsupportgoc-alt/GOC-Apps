@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-18** - BIR 2307: the scanned signature is no longer printed (name only).
 - **2026-12-18** - Payment Summary Report: Prepared, Checked and Approved by signatures.
 - **2026-12-18** - APV voucher list has Payment Summary Report; cheque monitoring portrait; letterhead on Accounting Excel.
 - **2026-12-17** - Cheque downloads cover the recent quarter and upcoming cheques (All dates still available).
