@@ -38,6 +38,7 @@ This repository only contains the app wrapper (no system code, no passwords). Ev
 
 ## What's new
 
+- **2026-12-18** - Payment Summary Report: subtotal, less 2307 and total shown when the layout hides the tax columns.
 - **2026-12-18** - Payroll sheet: pick the site inside the Preview; Print opens the Preview.
 - **2026-12-18** - BIR 2307: the scanned signature is no longer printed (name only).
 - **2026-12-18** - Payment Summary Report: Prepared, Checked and Approved by signatures.
